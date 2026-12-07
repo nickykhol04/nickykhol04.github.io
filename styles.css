@@ -845,3 +845,22 @@
         overflow-wrap: break-word;
     }
 }
+
+@media (max-width: 600px) {
+    .project-info {
+        display: grid;
+        grid-template-columns: 1fr;
+        height: auto;
+        min-height: 0;
+        gap: 16px;
+        padding: 20px 0;
+    }
+
+    .project-info > div {
+        min-width: 0;
+    }
+
+    .project-info span {
+        overflow-wrap: anywhere;
+    }
+}
