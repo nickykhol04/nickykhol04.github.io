@@ -864,3 +864,19 @@
         overflow-wrap: anywhere;
     }
 }
+
+.resume-button {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 13px 24px;
+    background: #18324A;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.resume-button:hover {
+    background: #2D6A8A;
+}
