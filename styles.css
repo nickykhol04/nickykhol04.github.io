@@ -778,7 +778,7 @@
         height: 210px;
         right: auto;
         top: auto;
-        margin: 25px 0;
+        margin: 25px auto;
     }
 }
 
@@ -816,7 +816,7 @@
 
 @media (max-width: 600px) {
     .project-info {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr;
         gap: 16px;
     }
 }
@@ -828,4 +828,20 @@
 
 .project-details .project-info {
     margin-top: 28px;
+}
+
+@media (max-width: 600px) {
+    .project-info {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .project-info > div {
+        min-width: 0;
+    }
+
+    .project-info span {
+        overflow-wrap: break-word;
+    }
 }
