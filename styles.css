@@ -860,3 +860,17 @@
 .resume-button:hover {
     background: #2D6A8A;
 }
+
+@media (max-width: 600px) {
+    .resume-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 22px;
+        margin-top: 18px;
+        border-radius: 5px;
+        font-size: 13px;
+        width: auto;
+        box-sizing: border-box;
+    }
+}
